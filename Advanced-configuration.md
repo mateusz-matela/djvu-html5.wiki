@@ -12,6 +12,7 @@ Available properties are:
 * `fileCacheSize` - how much memory (in bytes) can be used to store downloaded DjVu files. Bigger value means more memory consumption, but smaller chance that user will have to wait for download after switching page. ** The default is 8 MB.**
 * `pageCacheSize` - how much memory (in bytes) can be used to store decoded pages. Bigger value means more memory consumption but smaller chance that user will need to wait for decoding after switching page. **The default is 64 MB.**
 * `background` - string representation of the viewer background color, compliant with CSS color definition. **The default is "#666".**
+* `uiHideDelay` - how long (in milliseconds) it takes to hide the tool bar and scroll bars after the user interaction has stopped. Value of 0 means the UI will never be hidden. **The default is 1500.**
 * `pageMargin` - how much empty space (in pixels) can be visible when user scrolls to the border of the page. **The default is 8 pixels.**
 * `screenDPI` - value used to calculate how large the page should be presented on the screen at 100% zoom (and other zooms indirectly). Larger value means larger representation. **The default is 96.**
 * `maxZoom` - maximum value (in percents) the user can type in as requested zoom. **The default is 10000.**

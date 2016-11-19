@@ -16,3 +16,5 @@ Available properties are:
 * `pageMargin` - how much empty space (in pixels) can be visible when user scrolls to the border of the page. **The default is 8 pixels.**
 * `screenDPI` - value used to calculate how large the page should be presented on the screen at 100% zoom (and other zooms indirectly). Larger value means larger representation. **The default is 96.**
 * `maxZoom` - maximum value (in percents) the user can type in as requested zoom. **The default is 10000.**
+* `locationUpdateEnabled` - if set to `false`, it disables the feature of updating the `p` parameter in address bar on page change. **The default is `true`**. If the `p` parameter is defined when the viewer is first opened, this setting is ignored.
+* `textLayerEnabled` - if set to `false`, it disables the support for the text layer. **The default is `true`**.

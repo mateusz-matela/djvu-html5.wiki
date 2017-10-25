@@ -18,3 +18,4 @@ Available properties are:
 * `maxZoom` - maximum value (in percents) the user can type in as requested zoom. **The default is 10000.**
 * `locationUpdateEnabled` - if set to `false`, it disables the feature of updating the `p` parameter in address bar on page change. **The default is `true`**. If the `p` parameter is defined when the viewer is first opened, this setting is ignored.
 * `textLayerEnabled` - if set to `false`, it disables the support for the text layer. **The default is `true`**.
+* `useWebWorkers` - if set to `false`, the app will not use web workers and DjVu parsing/rendering will be done in the UI thread. **The default is `true`**, although in browsers that don't support web workers it's switched automatically.
